@@ -816,5 +816,23 @@ h1{
     font-size: 29px;
   }
 }
+/* スマホ版 hero-art 表示修正 */
+@media screen and (max-width: 768px) {
+  .hero-art {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
 
+    position: relative !important;
+    width: 80% !important;
+    max-width: 340px;
+    height: auto !important;
+
+    margin: 20px auto;
+    transform: none !important;
+
+    z-index: 10;
+    object-fit: contain;
+  }
+}
 
