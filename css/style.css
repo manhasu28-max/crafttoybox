@@ -834,5 +834,52 @@ h1{
     z-index: 10;
     object-fit: contain;
   }
+}/* =================================
+   スマホ版：ページ内スクロール
+================================= */
+
+@media screen and (max-width: 768px) {
+
+  html,
+  body {
+    width: 100%;
+    min-height: 100%;
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  /* メインコンテンツ */
+  .app,
+  .main-container {
+    height: auto;
+    min-height: 100svh;
+    overflow: visible;
+  }
+
+  /* タブページ */
+  .view {
+    height: auto;
+    min-height: 100svh;
+    max-height: none;
+    overflow: visible;
+    padding-bottom: 100px;
+  }
+
+  .view.active {
+    display: block;
+  }
+
+  /* ページ内のコンテンツ */
+  .view-content {
+    height: auto;
+    overflow: visible;
+  }
+
+  /* hero-art */
+  .hero-art {
+    max-width: 80%;
+    height: auto;
+  }
 }
 
