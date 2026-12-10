@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08b9ef">
+  <meta name="description" content="ポップなカートゥーン世界を巡る、個人ポートフォリオ。">
+  <title>jack amano — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<audio id="clickSound" preload="auto">
+  <source src="assets/click.mp3" type="audio/mpeg">
+</audio>
+<body>
+<div class="sound-control">
+  <button
+    id="soundToggle"
+    class="sound-toggle"
+    type="button"
+    aria-label="BGMを再生"
+    aria-pressed="false"
+  >
+    <span id="soundIcon">♪</span>
+    <span id="soundLabel">SOUND OFF</span>
+  </button>
+
+  <div class="sound-volume">
+    <input
+      id="soundVolume"
+      type="range"
+      min="0"
+      max="100"
+      value="35"
+      aria-label="BGM音量"
+    />
+  </div>
+</div>
+
+<audio id="portfolioBGM" loop preload="aute">
+  <source src="assets/bgm.mp3" type="audio/mpeg">
+</audio>
+<div class="loader" id="loader">
+  <div class="loader-content">
+    <div class="loader-logo">✦</div>
+    <h1>HELLO WORLD!</h1>
+    <p>PREPARING YOUR EXPERIENCE...</p>
+    <div class="loader-track">
+      <div class="loader-progress"></div>
+    </div>
+    <span class="loader-ready">LOADING...</span>
+  </div>
+  <span class="loader-star star-a">✦</span>
+  <span class="loader-star star-b">★</span>
+  <span class="loader-star star-c">✧</span>
+</div>
+<div id="soundIntro" class="sound-intro">
+  <div class="intro-content">
+    <div class="intro-icon">🎧</div>
+    <p class="intro-subtitle">WELCOME TO MY PAGE</p>
+    <p class="intro-message">音が流れます</p>
+
+    <button id="startWithSound" class="intro-start">
+      ▶ SOUND ON & START
+    </button>
+
+    <button id="startSilent" class="intro-skip">
+      音を出さずに入る →
+    </button>
+  </div>
+</div>
+
+<div class="transition-burst" id="transitionBurst">
+  <span>★</span>
+</div>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#" data-page="home" aria-label="ホームへ">
+        <span class="brand-mark">✦</span>
+        <span><strong>jack amano</strong><small>Portfolio / 2026</small></span>
+      </a>
+      <div class="top-meta"><span class="sound-dot"></span><span>CREATIVE MODE</span><span class="top-year">/ 2026</span></div>
+      <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span></button>
+    </header>
+
+    <main class="viewport" id="viewport">
+      <section class="view active home-view" data-view="home" aria-label="ホーム">
+        <div class="spark spark-one">✦</div><div class="spark spark-two">＋</div>
+        <div class="hero-copy">
+          <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+          <h1>Craft<br><em>Toy</em> box<span class="period">.</span></h1>
+          <p class="tagline">つくることで、つながる。</p>
+          <button class="enter-button" data-page="works"><span class="arrow-circle">↗</span><span>LET'S EXPLORE</span></button>
+          <div class="home-note">DESIGN <b>·</b> CODE <b>·</b> EXPERIMENT</div>
+        </div>
+        <div class="hero-art" role="img" aria-label="水色を基調としたカートゥーンの世界"></div>
+        <div class="floating-label">MY LITTLE<br>CREATIVE PLANET <span>★</span></div>
+        
+      </section>
+
+      <section class="view content-view" data-view="about" aria-label="自己紹介">
+        <div class="section-kicker">01 / ABOUT</div>
+        <div class="content-layout about-layout">
+          <div class="section-copy">
+            <p class="eyebrow">A LITTLE ABOUT ME</p>
+            <h2>Hi! I'm<br><span>jack.</span></h2>
+            <p class="lead">アイデアを、見て楽しい・触って楽しい体験に。</p>
+            <p class="body-copy">デザインとコードを行き来しながら、デジタルの中に小さな世界をつくっています。遊び心のある表現と、使いやすさのバランスを大切にしています。</p>
+            <div class="pill-row"><span>CREATIVE</span><span>CURIOUS</span><span>PLAYFUL</span></div>
+          </div>
+          <div class="about-sticker"><div class="sticker-sun">☀</div><div class="sticker-text">MADE<br>WITH<br><strong>LOVE!</strong></div><div class="sticker-star">✦</div></div>
+        </div>
+      </section>
+
+      <section class="view content-view" data-view="works" aria-label="制作物">
+        <div class="section-kicker">02 / WORLD</div>
+        <div class="works-heading"><div><p class="eyebrow">SELECTED CREATIONS</p><h2>Things I <span>made!</span></h2></div><p class="works-hint">カードを選んで<br>作品をのぞいてみる ↘</p></div>
+        <div class="work-grid">
+          <button class="work-card card-blue" data-project="0"><span class="work-number">PROJECT 01</span><span class="work-art art-window">✦<b>WEB</b>✦</span><span class="work-name">Utopia</span><span class="work-type">WEB DESIGN / 2026 ↗</span></button>
+          <button class="work-card card-yellow" data-project="1"><span class="work-number">PROJECT 02</span><span class="work-art art-shapes"><i></i><b>POP!</b><i></i></span><span class="work-name">Fantasy</span><span class="work-type">GRAPHIC / 2025 ↗</span></button>
+          <button class="work-card card-pink" data-project="2"><span class="work-number">PROJECT 03</span><span class="work-art art-character">☺</span><span class="work-name"> Alternative...</span><span class="work-type">ILLUSTRATION / 2025 ↗</span></button>
+        </div>
+      </section>
+
+      <section class="view content-view" data-view="skills" aria-label="スキル">
+        <div class="section-kicker">03 / SKILLS</div>
+        <div class="skills-layout"><div><p class="eyebrow">MY CREATIVE TOOLBOX</p><h2>Make it<br><span>happen!</span></h2><p class="lead">思いつきを、カタチにする道具たち。</p></div>
+          <div class="skill-board">
+            <div class="skill-item"><span class="skill-icon">✎</span><div><strong>Design</strong><small>Figma · Illustrator · Photoshop</small></div><b>01</b></div>
+            <div class="skill-item"><span class="skill-icon">⌘</span><div><strong>Front-end</strong><small>HTML · CSS · JavaScript</small></div><b>02</b></div>
+            <div class="skill-item"><span class="skill-icon">✦</span><div><strong>Creative</strong><small>Visual concept · Motion · UI</small></div><b>03</b></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view content-view" data-view="contact" aria-label="お問い合わせ">
+        <div class="section-kicker">04 / CONTACT</div>
+        <div class="contact-center"><div class="contact-cloud">☁</div><p class="eyebrow">LET'S MAKE SOMETHING!</p><h2>Say <span>hello.</span></h2><p class="lead">一緒におもしろいものをつくりませんか？</p><a class="contact-button" href="mailto:hello@example.com">MAIL ME <span>↗</span></a><div class="social-links"><a href="#" aria-label="X">𝕏</a><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="GitHub">⌘</a></div><small class="replace-note">※メール・SNSのリンクはご自身のものに変更してください。</small></div>
+      </section>
+
+      <section class="project-detail" id="projectDetail" aria-hidden="true">
+        <button class="detail-back" id="detailBack">← BACK TO WORKS</button>
+        <div class="detail-inner"><p class="eyebrow" id="detailCategory">PROJECT</p><h2 id="detailTitle">Project title</h2><div class="detail-visual" id="detailVisual">✦</div><p id="detailDescription" class="lead"></p><div class="detail-meta" id="detailMeta"></div></div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="メインナビゲーション">
+      <button class="nav-item selected" data-page="about"><span class="nav-num">01</span><span>ABOUT</span><b>↗</b></button>
+      <button class="nav-item" data-page="works"><span class="nav-num">02</span><span>WORLD</span><b>↗</b></button>
+      <button class="nav-item" data-page="skills"><span class="nav-num">03</span><span>SKILLS</span><b>↗</b></button>
+      <button class="nav-item" data-page="contact"><span class="nav-num">04</span><span>CONTACT</span><b>↗</b></button>
+      <div class="nav-social"><span>✦</span><span>© 2026</span></div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <button data-page="about">01 — ABOUT</button><button data-page="works">02 — WORKS</button><button data-page="skills">03 — SKILLS</button><button data-page="contact">04 — CONTACT</button>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
